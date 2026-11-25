@@ -54,7 +54,7 @@ Custom overrides to the Minimal Mistakes theme:
 - `/_includes/footer.html` - RSS feed link removed
 
 ### SEO settings (in `_config.yml`)
-- `url`, `og_image`, `social` (schema.org Person + `sameAs` profile links), `atom_feed.hide`, and site-verification placeholders.
+- `url`, `og_image`, `social` (schema.org Person + `sameAs` profile links), and `atom_feed.hide`.
 - Each page in `_pages/` has its own `description` front matter used for meta/Open Graph descriptions.
 
 ### Key Configuration
